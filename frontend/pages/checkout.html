@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mega Mall — Checkout</title>
+  <link rel="stylesheet" href="../css/mall.css">
+  <link rel="stylesheet" href="../css/checkout.css">
+</head>
+
+<body>
+<div id="app-root">
+  <header class="topbar">
+    <div class="left">
+      <button id="hamburger" class="hamburger" aria-label="open menu">☰</button>
+      <div class="brand">Mega Mall</div>
+    </div>
+    <div class="right-actions">
+      <button id="logoutBtn" class="btn ghost">Logout</button>
+    </div>
+  </header>
+
+  <main class="main-wrap checkout-main">
+    <section class="checkout-left">
+      <h2>Review Your Order</h2>
+      <div id="checkout-cart-list" class="checkout-items"></div>
+
+      <h3>Delivery Method</h3>
+      <form id="deliveryForm" class="delivery-form">
+        <label>
+          <input type="radio" name="delivery" value="standard" checked>
+          Standard Delivery (3–5 days) — $5.00
+        </label>
+        <label>
+          <input type="radio" name="delivery" value="express">
+          Express Delivery (1–2 days) — $15.00
+        </label>
+        <label>
+          <input type="radio" name="delivery" value="pickup">
+          Store Pickup — Free
+        </label>
+      </form>
+    </section>
+
+    <aside class="checkout-right">
+      <h2>Order Summary</h2>
+      <div id="order-summary">
+        <div>Items: <span id="summary-items">0</span></div>
+        <div>Subtotal: $<span id="summary-subtotal">0.00</span></div>
+        <div>Delivery: $<span id="summary-delivery">0.00</span></div>
+        <div class="total">Total: $<span id="summary-total">0.00</span></div>
+      </div>
+      <button id="place-order-btn" class="btn primary">Place Order</button>
+    </aside>
+  </main>
+</div>
+
+<script src="../js/checkout.js"></script>
+</body>
+</html>

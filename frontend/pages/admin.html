@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mega Mall — Admin</title>
+
+  <link rel="stylesheet" href="../css/mall.css">
+</head>
+
+<body>
+
+<div id="app-root">
+  <main class="main-wrap">
+
+    <section id="page-admin-login" class="page active">
+      <h2 class="myadmin-h2">Admin Login</h2>
+      <div class="admin-login-center">
+        <form id="adminLoginForm" class="admin-login-form" autocomplete="off">
+          <input class="admin-input" name="email" id="admin-email" type="email" placeholder="Admin email" required />
+          <input class="admin-input" name="password" id="admin-password" type="password" placeholder="Password" required />
+          <button class="btn primary" id="adminLoginBtn" type="submit">
+            Login as Admin
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section id="page-admin-dashboard" class="page">
+      <h2>Admin Dashboard</h2>
+      <div class="admin-grid">
+        <form id="adminAddForm" class="admin-form" autocomplete="off">
+          <input name="name" id="prod-name" placeholder="Product name" required />
+          <input name="price" id="prod-price" placeholder="Price (e.g. 1200)" required />
+          <input name="image" id="prod-image" placeholder="Image path or URL" />
+          <select id="prod-category">
+            <option value="houses">Houses</option>
+            <option value="room">Room</option>
+            <option value="parlor">Parlor</option>
+            <option value="kitchen">Kitchen</option>
+            <option value="clothes">Clothes</option>
+            <option value="devices">Devices</option>
+          </select>
+          <button class="btn primary" type="submit">Add Product</button>
+        </form>
+
+        <div id="adminProdList" class="admin-list"></div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="../js/admin.js"></script>
+
+</body>
+</html>

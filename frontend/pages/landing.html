@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mega Mall — Home</title>
+
+  <link rel="stylesheet" href="../css/mall.css">
+</head>
+
+<body>
+
+<div id="app-root">
+  <header class="topbar">
+    <div class="left">
+      <button id="hamburger" class="hamburger" aria-label="open menu">☰</button>
+      <div class="brand">Mega Mall</div>
+    </div>
+
+    <nav class="topnav" id="topnav">
+      <button data-page="home" class="nav-btn active">Home</button>
+      <button data-page="houses" class="nav-btn">Houses</button>
+      <button data-page="room" class="nav-btn">Room</button>
+      <button data-page="parlor" class="nav-btn">Parlor</button>
+      <button data-page="kitchen" class="nav-btn">Kitchen</button>
+      <button data-page="clothes" class="nav-btn">Clothes</button>
+      <button data-page="devices" class="nav-btn">Devices</button>
+    </nav>
+
+    <div class="right-actions">
+      <button id="adminPanelBtn" class="btn secondary" style="display:none">Admin</button>
+      <div id="cart-icon-wrap">
+        <button id="cart-btn" class="btn ghost" style="position: relative; padding: 0; width: 38px; height: 38px; display: flex; align-items: center; justify-content: center;">
+          <img id="cart-icon" src="../assets/icons/cart.webp" alt="Cart" style="width: 28px; height: 28px;" />
+          <span id="cart-count">0</span>
+        </button>
+      </div>
+      <button id="logoutBtn" class="btn ghost">Logout</button>
+    </div>
+  </header>
+
+  <aside id="sidebar" class="sidebar hidden" aria-hidden="true">
+    <button id="closeSidebar" class="close" aria-label="close sidebar">✕</button>
+    <ul class="side-list">
+      <li><a href="#" data-sidebar="houses" class="side-link">Houses</a></li>
+      <li><a href="#" data-sidebar="home" class="side-link">Home</a></li>
+      <li><a href="#" data-sidebar="room" class="side-link">Room</a></li>
+      <li><a href="#" data-sidebar="parlor" class="side-link">Parlor</a></li>
+      <li><a href="#" data-sidebar="kitchen" class="side-link">Kitchen</a></li>
+      <li><a href="#" data-sidebar="clothes" class="side-link">Clothes</a></li>
+      <li><a href="#" data-sidebar="devices" class="side-link">Devices</a></li>
+      <li><a href="#" data-sidebar="about" class="side-link">About Us</a></li>
+      <li><a href="#" data-sidebar="contact" class="side-link">Contact Us</a></li>
+      <li><a href="#" data-sidebar="privacy" class="side-link">Privacy Policy</a></li>
+    </ul>
+  </aside>
+
+  <main class="main-wrap">
+    <section id="page-home" class="page active">
+      <div class="hero">
+        <div class="hero-text">
+          <h1>Welcome to GNS Mall</h1>
+          <p>Curated products for home, kitchen, fashion and tech.</p>
+          <div class="cta-row">
+            <button class="btn primary" data-go="devices">Shop Devices</button>
+            <button class="btn" data-go="room">Explore Room</button>
+          </div>
+        </div>
+        <img src="../assets/images/mall.webp" alt="mall hero">
+      </div>
+    </section>
+
+    <!-- Placeholder for other pages (houses, room, etc.) -->
+    <section id="page-houses" class="page"></section>
+    <section id="page-room" class="page"></section>
+    <section id="page-parlor" class="page"></section>
+    <section id="page-kitchen" class="page"></section>
+    <section id="page-clothes" class="page"></section>
+    <section id="page-devices" class="page"></section>
+
+    <footer class="footer">© Mega Mall — demo</footer>
+  </main>
+</div>
+
+<script src="../js/storage.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/main.js"></script>
+
+</body>
+</html>
